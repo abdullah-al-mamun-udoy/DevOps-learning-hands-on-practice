@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 # Initialize empty arrays
@@ -20,3 +21,9 @@ STRINGS+=("world")
 NAMES+=("John")
 NAMES+=("Eric")
 NAMES+=("Jessica")
+
+# Get the number of elements in the NAMES array
+NumberOfNames=${#NAMES[@]}
+
+echo "number of elements : $NumberOfNames"
+
